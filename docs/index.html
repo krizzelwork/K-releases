@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0F6B4C" />
+    <meta name="color-scheme" content="light dark" />
+    <meta
+      name="description"
+      content="Download K, a free offline money and budget tracker. Your data stays private."
+    />
+    <title>K: Offline Money &amp; Budget</title>
+    <link rel="icon" href="favicon.svg" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="brand">
+        <div class="mark" aria-hidden="true">K</div>
+        <div>
+          <h1>K: Offline Money &amp; Budget</h1>
+          <p class="tagline">Offline Money and Budget Tracker</p>
+        </div>
+      </header>
+      <p class="lead">
+        K is free, works offline, and keeps your data private. Track budgets and insights, scan
+        receipts, and use multi-currency wallets with PHP as the default.
+      </p>
+      <ul class="features">
+        <li>Budgets and spending insights</li>
+        <li>Receipt scanning on your device</li>
+        <li>Multi-currency wallets, default PHP</li>
+      </ul>
+      <form class="card" id="download-form">
+        <label class="field">
+          <span>Name</span>
+          <input id="name" name="name" autocomplete="name" required minlength="2" maxlength="60" />
+        </label>
+        <label class="field">
+          <span>Email (optional)</span>
+          <input id="email" name="email" type="email" autocomplete="email" maxlength="254" />
+        </label>
+        <label class="field">
+          <span>How did you hear about K? (optional)</span>
+          <select id="source" name="source">
+            <option value="">Select one</option>
+            <option value="Facebook">Facebook</option>
+            <option value="Friend">Friend</option>
+            <option value="Other">Other</option>
+          </select>
+        </label>
+        <div class="hp" aria-hidden="true">
+          <label>
+            Company
+            <input id="website" tabindex="-1" autocomplete="off" name="website" />
+          </label>
+        </div>
+        <button class="btn" id="download-button" type="submit">Download for Android</button>
+        <p class="error" id="error" hidden></p>
+        <p class="privacy">
+          Your name (and email, if you add it) is only used so the developer can thank you and send
+          updates.
+        </p>
+      </form>
+      <section class="support" aria-labelledby="support-heading">
+        <h2 id="support-heading">Support K</h2>
+        <p class="support-copy">K is 100% free, always. Donations are welcome but never required. 💚</p>
+        <img
+          class="support-qr"
+          src="support-qr.png"
+          alt="Donation QR code for K"
+          width="220"
+          height="220"
+        />
+        <p class="support-caption">Scan with GCash, Maya, or any bank app (InstaPay)</p>
+        <a class="save-qr" href="support-qr.png" download="support-qr.png">Save QR</a>
+      </section>
+    </main>
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
